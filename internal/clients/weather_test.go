@@ -59,7 +59,9 @@ func TestWeatherClientGetWeather(t *testing.T) {
 		}
 
 		w.Header().Set("Content-Type", "application/json")
-		_ = json.NewEncoder(w).Encode(weatherData)
+		if err := json.NewEncoder(w).Encode(weatherData); err != nil {
+			t.Errorf("encoding weather response: %v", err)
+		}
 	}))
 	defer server.Close()
 
@@ -214,7 +216,9 @@ func TestWeatherClientFetchWeather(t *testing.T) {
 		}
 
 		w.Header().Set("Content-Type", "application/json")
-		_ = json.NewEncoder(w).Encode(weatherData)
+		if err := json.NewEncoder(w).Encode(weatherData); err != nil {
+			t.Errorf("encoding weather response: %v", err)
+		}
 	}))
 	defer server.Close()
 
