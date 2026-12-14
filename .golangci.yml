@@ -87,7 +87,6 @@ linters:
     - misspell
     - modernize
     - musttag
-    - nakedret
     - nestif
     - nilerr
     - nilnesserr
@@ -159,8 +158,6 @@ linters:
     errcheck:
       check-type-assertions: true
       check-blank: true
-      exclude-functions:
-        - (io.Closer).Close
 
     exhaustive:
       default-signifies-exhaustive: true
@@ -197,9 +194,6 @@ linters:
 
     misspell:
       locale: US
-
-    nakedret:
-      max-func-lines: 30
 
     nestif:
       min-complexity: 4

@@ -129,7 +129,9 @@ func (c *WeatherClient) fetchWeather(ctx context.Context, lat, lon float64) (*mo
 	if err != nil {
 		return nil, fmt.Errorf("executing request: %w", err)
 	}
-	defer resp.Body.Close()
+	// A close failure on a response body that has already been decoded cannot
+	// change the result and carries nothing the caller can act on.
+	defer resp.Body.Close() //nolint:errcheck // body close after full read is not actionable
 
 	if resp.StatusCode != http.StatusOK {
 		//nolint:errcheck // Best effort for error logging
