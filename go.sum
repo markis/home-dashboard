@@ -12,6 +12,8 @@ github.com/chromedp/cdproto v0.162.7 h1:pQoKy/onbhpK13On62R3985i8/75Oktl46rtLAym
 github.com/chromedp/cdproto v0.162.7/go.mod h1:h68JaIuFr9o3yiayxEYhBdvaxgYO3shDrPSYhNlyfu0=
 github.com/chromedp/chromedp v0.24.9 h1:2P8yfWHW8WZCYtDaKinbyFNR9/FG4bzm4CprqAYZnL0=
 github.com/chromedp/chromedp v0.24.9/go.mod h1:srrfn1jl/7w5WCu11lFXYY7sVWEiT/DDHZwxH1mkIQw=
+github.com/chromedp/chromedp v0.25.0 h1:NuxZ5T0Co6BzhZSOTK/rRT4lS7Pq/NY2SHqTP7KD2EI=
+github.com/chromedp/chromedp v0.25.0/go.mod h1:srrfn1jl/7w5WCu11lFXYY7sVWEiT/DDHZwxH1mkIQw=
 github.com/felixge/httpsnoop v1.1.0 h1:3YtUj32ZZkqZtt3sZZsClsymw/QDuVfpNhoA31zeORc=
 github.com/felixge/httpsnoop v1.1.0/go.mod h1:Zqxgdd+1Rkcz8euOqdr7lqgCRJztwr5hp9vDSi5UZCE=
 github.com/go-json-experiment/json v0.0.0-20260213210345-44df1a37e875 h1:XGPtjxqp0FS8jj1Z7QGcSOSgyq1fUPjNyJXvi3KfI4A=

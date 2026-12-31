@@ -3,7 +3,7 @@ module github.com/markis/home-dashboard
 go 1.26.0
 
 require (
-	github.com/chromedp/chromedp v0.24.9
+	github.com/chromedp/chromedp v0.25.0
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.73.0
 	go.opentelemetry.io/otel v1.48.0
 	go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc v1.48.0
