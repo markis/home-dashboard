@@ -28,10 +28,14 @@ golangci-lint fmt                      # auto-apply gofumpt + goimports with mod
   `extra` rules (`clothe-returns`, `group-params`) and the goimports
   `local-prefixes` live in `.golangci.yml`, and `golangci-lint run` fails on
   formatting violations.
-- CI runs `golangci-lint` pinned to v2.15.0 (lint.yml) so fix locally with the
-  same version.
-- CI tests with `go test -race` and `CGO_ENABLED=1` (race detector requirement;
-  needs a C toolchain). Plain `go test ./...` is fine for fast local iteration.
+- Tool versions (go, golangci-lint, hk) are pinned in `.config/mise.toml`; the
+  checks live in `.config/hk.pkl`. CI (`.github/workflows/check.yml`, via the
+  shared markis/.github hk-check workflow) runs exactly `hk check --all`, so
+  run that locally for the same result. The pre-commit hook runs the linters.
+- The hk `go-test` step runs `go test -race -coverprofile=coverage.out` with
+  `CGO_ENABLED=1` (race detector requirement; needs a C toolchain); CI then
+  renders `scripts/coverage-summary.sh` into the job summary. Plain
+  `go test ./...` is fine for fast local iteration.
 - `.golangci.yml` uses an explicit linter enable list (not `default: all`) so
   renamed/removed linters can't silently start failing CI — add new linters
   there on purpose. Hard limits (funlen 100 lines/50 statements, lll 120,

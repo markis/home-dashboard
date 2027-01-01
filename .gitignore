@@ -13,3 +13,6 @@ ignore*
 
 static/fonts/*.woff*
 static/fonts/*.css
+
+# go test -coverprofile output (hk go-test step)
+coverage.out
